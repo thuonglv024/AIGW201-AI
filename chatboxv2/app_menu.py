@@ -92,10 +92,9 @@ with gr.Blocks(theme=gr.themes.Soft(primary_hue="emerald", secondary_hue="green"
                css="footer {visibility: hidden}") as demo:
     # --- PHẦN HEADER ĐÃ SỬA ---
     with gr.Row():
-        # # Cột cho ảnh
-        with gr.Column(scale=1, min_width=100):
-            # Dòng code đúng, không có tham số 'display'
-            gr.Image('meo.jpg', show_label=False, interactive=False, height=100, width=100)
+        # Cột cho ảnh
+        with gr.Column(scale=1, min_width=80):
+            gr.Image('meo.jpg', show_label=False, interactive=False, height=80, width=50)
 
         # Cột cho chữ
         with gr.Column(scale=4):
