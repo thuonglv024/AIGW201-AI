@@ -216,6 +216,12 @@ class ChatBotApp:
                 command=lambda k=key: self.show_questions(k)
             ).pack(pady=6, padx=8, fill=tk.X)
 
+            # --- Thêm nút Thoát ---
+        tk.Button(
+            self.menu_content_frame, text="Thoát chương trình", fg="#FF6666",
+            command=self.root.destroy  # đóng cửa sổ chính
+        ).pack(pady=10)
+
     # ====== Hiển thị câu hỏi trong 1 mục ======
     def show_questions(self, section_key):
         for widget in self.menu_content_frame.winfo_children():
