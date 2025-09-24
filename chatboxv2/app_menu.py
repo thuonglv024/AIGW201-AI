@@ -93,14 +93,14 @@ with gr.Blocks(theme=gr.themes.Soft(primary_hue="emerald", secondary_hue="green"
     # --- PHẦN HEADER ĐÃ SỬA ---
     with gr.Row():
         # Cột cho ảnh
-        with gr.Column(scale=1, min_width=80):
+        with gr.Column(scale=1, min_width=160):
             gr.Image('meo.jpg', show_label=False, interactive=False, height=80, width=50)
 
         # Cột cho chữ
         with gr.Column(scale=4):
             gr.Markdown(
                 """
-                <div style="text-align: left; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: block; margin-left: -10px;">
+                <div style="text-align: left; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: block; margin-left: -25%;">
                     <h1 style="color: #00695c; text-align: center;">Trợ lý Thời trang</h1>
                     <p style="color: #555; text-align: center;">Hỏi bất cứ điều gì, tôi sẽ nhận diện từ khóa để trả lời!</p>
                 </div>
